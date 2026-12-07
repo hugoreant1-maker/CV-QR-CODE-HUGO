@@ -1,0 +1,6 @@
+{
+  "name": "Wonny — Assistant Vocal de Won",
+  "description": "Assistant vocal professionnel francophone de Won (Hugo Réant) avec synthèse vocale masculine naturelle.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
